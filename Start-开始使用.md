@@ -1,6 +1,5 @@
 # 安装方式
-## 引入依赖
--  
+## 引入依赖 
 ```xml
 <dependency>
   <groupId>com.zhouzifei</groupId>

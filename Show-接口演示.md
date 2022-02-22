@@ -1,4 +1,5 @@
-```文件上传
+#文件上传
+```
     /**
      * MultipartFile类型的文件上传
      * @param file
@@ -19,7 +20,7 @@
      * @return 完成的文件信息
      */
     VirtualFile uploadFile(InputStream is, String fileName);
-/**
+   /**
      * MultipartFile类型的文件分片上传
      * @param file 文件
      * @return 完成的文件信息
@@ -40,8 +41,8 @@
      */
     VirtualFile multipartUpload(MultipartFile file, MetaDataRequest metaDataRequest);
 ```
+#删除文件
 ```
-删除文件
     /**
      * 删除文件
      * @param fileName 文件名称
@@ -49,8 +50,8 @@
      */
     boolean removeFile(String fileName);
 ```
+#文件下载
 ```
-文件下载
     /**
      * 下载文件
      * @param fileName 文件名称
@@ -73,7 +74,8 @@
      */
     VirtualFile saveToCloudStorage(String fileUrl, String referer,String fileName);
 ```
-    
+#文件移动
+```    
     /**
      * InputStream
      * @param inputStream 文件
@@ -88,7 +90,9 @@
      * @return 断点续传
      */
     abstract CheckFileResult checkFile(MetaDataRequest metaDataRequest, HttpServletRequest request);
-```文件列表   
+```
+#文件列表 
+```  
  /**
      * InputStream
      * @param metaDataRequest 文件
@@ -97,7 +101,7 @@
      */
     abstract List<VirtualFile> fileList(FileListRequesr fileListRequesr);
 ```
+#判断文件是否存在
 ```
-判断文件是否存在
     boolean exists(String fileName);
 ```
